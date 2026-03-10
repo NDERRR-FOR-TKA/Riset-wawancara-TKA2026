@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Riset TKA Matematika SMP 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#1E3A5F;--cobalt:#2563EB;--sky:#BAE6FD;--ice:#F0F9FF;
+  --teal:#0D9488;--teal-lt:#CCFBF1;
+  --amber:#D97706;--amber-lt:#FEF3C7;
+  --rose:#E11D48;--rose-lt:#FFE4E6;
+  --violet:#7C3AED;--cyan:#0891B2;
+  --ink:#0F172A;--slate:#F8FAFC;--muted:#64748B;
+  --border:#E2E8F0;--white:#FFFFFF;
+}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:#EEF2F7;color:var(--ink);font-size:15px;line-height:1.6}
+
+.page{max-width:700px;margin:0 auto;padding:0.9rem 0.85rem 3rem}
+@media(min-width:640px){.page{padding:2rem 1.5rem 4rem}}
+
+/* HERO */
+.hero{
+  background:linear-gradient(145deg,#1E3A5F 0%,#1a4480 45%,#2563EB 100%);
+  border-radius:16px;padding:1.3rem 1.15rem 1.2rem;
+  margin-bottom:1.4rem;position:relative;overflow:hidden;
+  box-shadow:0 8px 28px #1e3a5f30;
+}
+@media(min-width:640px){.hero{border-radius:20px;padding:2.5rem 2rem 2rem;margin-bottom:2rem}}
+.hero::before{content:'';position:absolute;top:-40px;right:-40px;width:130px;height:130px;border-radius:50%;background:rgba(255,255,255,0.05)}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:5px;
+  background:var(--teal);color:#fff;
+  font-family:'Syne',sans-serif;font-size:0.6rem;font-weight:700;
+  letter-spacing:0.1em;text-transform:uppercase;
+  padding:0.22rem 0.65rem;border-radius:100px;margin-bottom:0.75rem;
+}
+.hero h1{
+  font-family:'Syne',sans-serif;font-size:1.55rem;
+  font-weight:800;color:#fff;line-height:1.2;margin-bottom:0.5rem;
+}
+@media(min-width:400px){.hero h1{font-size:1.85rem}}
+@media(min-width:640px){.hero h1{font-size:2.5rem}}
+.hero h1 em{color:var(--sky);font-style:normal}
+.hero-desc{color:#93C5FD;font-size:0.82rem;line-height:1.55;max-width:420px;margin-bottom:0.9rem}
+.hero-pills{display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:0.85rem}
+.hero-pill{
+  display:flex;align-items:center;gap:5px;
+  background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.12);
+  color:#BAE6FD;font-size:0.71rem;padding:0.22rem 0.6rem;border-radius:100px;
+}
+.pill-dot{width:5px;height:5px;border-radius:50%;background:var(--teal);flex-shrink:0}
+
+/* SECTION HEADER */
+.sec{margin:1.6rem 0 0.9rem}
+@media(min-width:640px){.sec{margin:2.2rem 0 1.1rem}}
+.sec-row{display:flex;align-items:center;gap:0.55rem;margin-bottom:0.3rem}
+.sec-num{font-family:'Syne',sans-serif;font-size:0.6rem;font-weight:700;letter-spacing:0.12em;color:var(--muted);text-transform:uppercase;white-space:nowrap}
+.sec-line{flex:1;height:1px;background:var(--border)}
+.sec-title{font-family:'Syne',sans-serif;font-size:1.05rem;font-weight:800;color:var(--navy)}
+@media(min-width:480px){.sec-title{font-size:1.18rem}}
+.sec-dot{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--teal);margin-left:5px;vertical-align:middle;position:relative;top:-2px}
+
+/* NS CARDS */
+.ns-list{display:flex;flex-direction:column;gap:0.9rem}
+.ns-card{background:#fff;border-radius:13px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,0.07);border:1px solid var(--border);transition:transform 0.2s,box-shadow 0.2s}
+.ns-card:hover{transform:translateY(-2px);box-shadow:0 6px 22px rgba(0,0,0,0.11)}
+.ns-hdr{display:flex;align-items:center;gap:0.75rem;padding:0.8rem 0.95rem;color:#fff}
+.ns-avatar{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,0.2);border:2px solid rgba(255,255,255,0.3);display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-size:1rem;font-weight:800;flex-shrink:0}
+.ns-name{font-family:'Syne',sans-serif;font-weight:700;font-size:0.85rem;line-height:1.3}
+.ns-row{display:grid;grid-template-columns:100px 1fr;border-top:1px solid var(--border)}
+@media(min-width:380px){.ns-row{grid-template-columns:115px 1fr}}
+.ns-label{padding:0.55rem 0.75rem;font-weight:600;font-size:0.71rem;color:var(--muted);background:var(--slate);display:flex;align-items:flex-start;padding-top:0.68rem}
+.ns-val{padding:0.55rem 0.8rem;color:var(--ink);line-height:1.5;font-size:0.82rem}
+
+/* TIPS */
+.tips-list{display:flex;flex-direction:column;gap:0.75rem}
+@media(min-width:540px){.tips-list{display:grid;grid-template-columns:1fr 1fr;gap:0.85rem}}
+.tip-card{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,0.07);border:1px solid var(--border);transition:transform 0.2s,box-shadow 0.2s}
+.tip-card:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,0,0,0.11)}
+.tip-hdr{display:flex;align-items:center;gap:0.65rem;padding:0.7rem 0.9rem;color:#fff}
+.tip-num{font-family:'Syne',sans-serif;font-size:1.35rem;font-weight:800;opacity:0.28;line-height:1;flex-shrink:0}
+.tip-title{font-family:'Syne',sans-serif;font-weight:700;font-size:0.83rem;line-height:1.3}
+.tip-body{padding:0.7rem 0.9rem;font-size:0.8rem;color:var(--muted);line-height:1.55;background:var(--slate)}
+
+/* PRIORITY */
+.prio-wrap{margin-top:1.5rem;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.prio-label{font-family:'Syne',sans-serif;font-size:0.83rem;font-weight:700;color:var(--navy);margin-bottom:0.65rem}
+.prio-table{width:100%;border-collapse:collapse;background:#fff;border-radius:11px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,0.07);font-size:0.8rem;min-width:320px}
+.prio-table thead tr{background:var(--navy);color:#fff}
+.prio-table th{padding:0.6rem 0.8rem;text-align:left;font-family:'Syne',sans-serif;font-size:0.68rem;letter-spacing:0.05em;font-weight:700}
+.prio-table th:first-child{text-align:center}
+.prio-table tbody tr:nth-child(even){background:var(--slate)}
+.prio-table tbody tr:hover{background:#EFF6FF}
+.prio-table td{padding:0.5rem 0.8rem;vertical-align:middle}
+.prio-table td:first-child{text-align:center;font-size:0.85rem}
+.prio-table td:nth-child(2){font-weight:500}
+
+/* CLOSING */
+.closing{margin-top:1.8rem;background:linear-gradient(135deg,var(--ice),var(--teal-lt));border:1.5px solid var(--teal);border-radius:13px;padding:1.3rem 1.1rem;text-align:center}
+.closing p{color:var(--navy);font-size:0.87rem;line-height:1.7;font-style:italic}
+
+footer{text-align:center;margin-top:2rem;color:var(--muted);font-size:0.71rem;padding-bottom:1.2rem}
+
+/* ANIMATIONS */
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.hero{animation:fadeUp 0.5s ease both}
+.ns-card,.tip-card,.closing{animation:fadeUp 0.45s ease both}
+.ns-card:nth-child(1){animation-delay:.05s}.ns-card:nth-child(2){animation-delay:.10s}
+.ns-card:nth-child(3){animation-delay:.15s}.ns-card:nth-child(4){animation-delay:.20s}
+.tip-card:nth-child(1){animation-delay:.05s}.tip-card:nth-child(2){animation-delay:.10s}
+.tip-card:nth-child(3){animation-delay:.15s}.tip-card:nth-child(4){animation-delay:.20s}
+.tip-card:nth-child(5){animation-delay:.25s}.tip-card:nth-child(6){animation-delay:.30s}
+.closing{animation-delay:.2s}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="hero">
+    <div class="hero-tag">Riset Lapangan · Maret 2026</div>
+    <h1>TKA <em>Matematika</em><br/>SMP Pusmendik 2026</h1>
+    <p class="hero-desc">Ringkasan wawancara 4 narasumber siswa kelas IX dan kumpulan tips strategi belajar menghadapi TKA 2026.</p>
+    <div class="hero-pills">
+      <div class="hero-pill"><span class="pill-dot"></span>4 Narasumber Kelas IX</div>
+      <div class="hero-pill"><span class="pill-dot"></span>6 Tips Strategi</div>
+      <div class="hero-pill"><span class="pill-dot"></span>Analisis Gladi Bersih</div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-row"><span class="sec-num">01</span><div class="sec-line"></div></div>
+    <div class="sec-title">Ringkasan Wawancara Narasumber<span class="sec-dot"></span></div>
+  </div>
+
+  <div class="ns-list">
+    <div class="ns-card">
+      <div class="ns-hdr" style="background:linear-gradient(135deg,#1E3A5F,#2563EB)">
+        <div class="ns-avatar">T</div>
+        <div class="ns-name">Narasumber 1 — Tristanio (GIKI B)</div>
+      </div>
+      <div class="ns-row"><div class="ns-label">Strategi</div><div class="ns-val">Fokus mandiri, utamakan MTK. Belajar 2 materi/minggu bergantian: Bilangan+Aljabar → Geometri+Data+Peluang.</div></div>
+      <div class="ns-row"><div class="ns-label">Prinsip</div><div class="ns-val">Pahami → Coba → Evaluasi → Coba Lagi. Memahami fungsi rumus, bukan menghafal. Contoh: bangun dua alas → V = L.Alas × Tinggi.</div></div>
+      <div class="ns-row"><div class="ns-label">Prediksi</div><div class="ns-val">Aljabar dan Geometri.</div></div>
+      <div class="ns-row"><div class="ns-label">Keyakinan</div><div class="ns-val">Belum bisa disimpulkan — tidak sempat ikut Gladi Bersih karena error teknis.</div></div>
+    </div>
+
+    <div class="ns-card">
+      <div class="ns-hdr" style="background:linear-gradient(135deg,#0D9488,#059669)">
+        <div class="ns-avatar">Z</div>
+        <div class="ns-name">Narasumber 2 — Zaidan (GIKI)</div>
+      </div>
+      <div class="ns-row"><div class="ns-label">Sumber</div><div class="ns-val">Bimbel (GO) dan latihan mandiri.</div></div>
+      <div class="ns-row"><div class="ns-label">Strategi B. Indo</div><div class="ns-val">Latihan baca cepat, 30 soal/hari. Cari inti langsung — jangan baca teks dari awal.</div></div>
+      <div class="ns-row"><div class="ns-label">Strategi MTK</div><div class="ns-val">Mulai dari soal paling mudah dulu, baru naik ke yang sulit.</div></div>
+      <div class="ns-row"><div class="ns-label">Materi</div><div class="ns-val">Bilangan Bulat & Pecahan, Berpangkat & Akar, Aritmetika Sosial, Perbandingan, Garis & Sudut, Bangun Ruang, Statistika, Lingkaran — diulang sampai paham.</div></div>
+      <div class="ns-row"><div class="ns-label">Keyakinan</div><div class="ns-val">Yakin B. Indo. Pasrah tapi optimis MTK. <em>Bismillah dapat 100!</em></div></div>
+    </div>
+
+    <div class="ns-card">
+      <div class="ns-hdr" style="background:linear-gradient(135deg,#E11D48,#BE123C)">
+        <div class="ns-avatar">D</div>
+        <div class="ns-name">Narasumber 3 — Diva Aurel (C)</div>
+      </div>
+      <div class="ns-row"><div class="ns-label">Strategi B. Indo</div><div class="ns-val">Baca soal dulu, cari jawabannya di teks. Lebih efisien!</div></div>
+      <div class="ns-row"><div class="ns-label">Strategi MTK</div><div class="ns-val">Pahami konsep, jangan hafal. Fokus ulang materi kelas 7 & 8 yang masih lemah.</div></div>
+      <div class="ns-row"><div class="ns-label">Prediksi</div><div class="ns-val">Aljabar, Bilangan, Peluang, Geometri, dan Membaca Data (grafik/tabel/diagram).</div></div>
+      <div class="ns-row"><div class="ns-label">Keyakinan</div><div class="ns-val">Yakin tidak yakin — belajar sejak Desember, sempat terhenti karena UPRAK.</div></div>
+    </div>
+
+    <div class="ns-card">
+      <div class="ns-hdr" style="background:linear-gradient(135deg,#D97706,#B45309)">
+        <div class="ns-avatar">B</div>
+        <div class="ns-name">Narasumber 4 — Bayu (GIKI B)</div>
+      </div>
+      <div class="ns-row"><div class="ns-label">Strategi</div><div class="ns-val">Belajar spontan bersama teman — mengikuti materi yang dibahas kelompok (Tristanio).</div></div>
+      <div class="ns-row"><div class="ns-label">Prediksi</div><div class="ns-val">Mengikuti topik yang sedang dibahas bersama.</div></div>
+      <div class="ns-row"><div class="ns-label">Keyakinan</div><div class="ns-val">Santai dan mengalir, belajar natural bersama teman.</div></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-row"><span class="sec-num">02</span><div class="sec-line"></div></div>
+    <div class="sec-title">Tips & Strategi Belajar TKA<span class="sec-dot"></span></div>
+  </div>
+
+  <div class="tips-list">
+    <div class="tip-card">
+      <div class="tip-hdr" style="background:linear-gradient(135deg,#1E3A5F,#2563EB)">
+        <div class="tip-num">01</div><div class="tip-title">Pahami, Jangan Hafal</div>
+      </div>
+      <div class="tip-body">Fokus MEMAHAMI konsep dan logikanya. Kenapa rumus ini berlaku? Satu pemahaman menggantikan banyak hafalan.</div>
+    </div>
+    <div class="tip-card">
+      <div class="tip-hdr" style="background:linear-gradient(135deg,#0D9488,#059669)">
+        <div class="tip-num">02</div><div class="tip-title">Mulai dari yang Mudah</div>
+      </div>
+      <div class="tip-body">Bangun momentum dari soal yang dikuasai, lalu naikkan tingkat kesulitan bertahap. Jangan langsung ke yang tersulit.</div>
+    </div>
+    <div class="tip-card">
+      <div class="tip-hdr" style="background:linear-gradient(135deg,#7C3AED,#6D28D9)">
+        <div class="tip-num">03</div><div class="tip-title">Bagi Materi per Minggu</div>
+      </div>
+      <div class="tip-body">Minggu 1 → Bilangan+Aljabar. Minggu 2 → Geometri+Transformasi. Minggu 3 → Data & Peluang. Konsisten &gt; dadakan.</div>
+    </div>
+    <div class="tip-card">
+      <div class="tip-hdr" style="background:linear-gradient(135deg,#D97706,#B45309)">
+        <div class="tip-num">04</div><div class="tip-title">Fokus Materi Prioritas</div>
+      </div>
+      <div class="tip-body">Aljabar, Geometri, Perbandingan, Data & Statistika, serta Peluang paling berpeluang keluar. Prioritaskan!</div>
+    </div>
+    <div class="tip-card">
+      <div class="tip-hdr" style="background:linear-gradient(135deg,#0891B2,#0E7490)">
+        <div class="tip-num">05</div><div class="tip-title">Cermat Membaca Soal</div>
+      </div>
+      <div class="tip-body">Soal TKA berbentuk narasi panjang. Identifikasi dulu apa yang diketahui dan ditanya sebelum mulai menghitung.</div>
+    </div>
+    <div class="tip-card">
+      <div class="tip-hdr" style="background:linear-gradient(135deg,#E11D48,#BE123C)">
+        <div class="tip-num">06</div><div class="tip-title">Waspadai Soal PGK</div>
+      </div>
+      <div class="tip-body">Pilihan Ganda Kompleks: SEMUA jawaban benar harus dipilih. Cek tiap opsi satu per satu — satu terlewat = salah semua!</div>
+    </div>
+  </div>
+
+  <div class="prio-wrap">
+    <div class="prio-label">Urutan Prioritas Materi Berdasarkan Riset</div>
+    <table class="prio-table">
+      <thead><tr><th>⭐</th><th>Materi</th><th>Keterangan</th></tr></thead>
+      <tbody>
+        <tr><td>⭐⭐⭐</td><td>Aljabar & Persamaan Linear</td><td>Disebut 3 dari 4 narasumber</td></tr>
+        <tr><td>⭐⭐⭐</td><td>Geometri & Pengukuran</td><td>Porsi terbesar di gladi bersih</td></tr>
+        <tr><td>⭐⭐⭐</td><td>Data, Grafik & Statistika</td><td>Selalu ada di soal konteks nyata</td></tr>
+        <tr><td>⭐⭐</td><td>Bilangan & Aritmetika Sosial</td><td>Dasar semua materi, sering PGK</td></tr>
+        <tr><td>⭐⭐</td><td>Peluang</td><td>Muncul di gladi, konsep mudah</td></tr>
+        <tr><td>⭐⭐</td><td>Perbandingan</td><td>Berbalik nilai & senilai, sering muncul</td></tr>
+        <tr><td>⭐</td><td>Transformasi Geometri</td><td>Translasi & Rotasi — ~2 soal</td></tr>
+        <tr><td>⭐</td><td>Barisan & Pola Bilangan</td><td>Biasanya 1–2 soal per tes</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="closing">
+    <p>Semangat buat semua pejuang TKA 2026! 💪<br/>
+    Pahami materinya, istirahat cukup, dan masuk ruangan dengan tenang.<br/>
+    Semoga kalian semua diterima di SMA/SMK Negeri impian. <strong>AMIN!</strong></p>
+  </div>
+
+  <footer>Riset TKA Matematika SMP Pusmendik 2026 &nbsp;·&nbsp; Maret 2026</footer>
+</div>
+</body>
+</html>
